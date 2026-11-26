@@ -1,0 +1,8 @@
+{
+  "name": "Sistem Pelayanan Perpustakaan SMKN 3 Soppeng",
+  "description": "Portal layanan perpustakaan SMKN 3 Soppeng untuk akses katalog baca, peminjaman buku, pengembalian, profil perpustakaan, tim pengelola, dan unduhan dokumen resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
